@@ -1,0 +1,62 @@
+search,pmid,uses_nhanes,producer_status_assignment
+A,36474419,yes,none (continuous urinary equol)
+A,40016447,yes,none (continuous urinary equol)
+A,40604928,yes,none (continuous urinary equol)
+A,40662102,yes,none (continuous urinary equol)
+A,37179289,yes,none (continuous urinary equol)
+A,41225494,yes,none (continuous urinary equol)
+A,38448045,yes,none (continuous urinary equol)
+A,34489871,yes,none (continuous urinary equol)
+A,35399831,yes,none (continuous urinary equol)
+A,42889015,yes,none (continuous urinary equol; interpreted as reflecting gut microbial conversion capacity)
+A,42091940,yes,none (continuous urinary equol)
+A,41533223,yes,none (continuous urinary equol)
+A,15928707,yes,none (descriptive concentrations)
+A,23596167,yes,none (correlates of concentrations)
+A,24381220,yes,none (continuous urinary equol)
+A,34383217,yes,none (continuous urinary equol)
+A,25990984,yes,none (enterolactone)
+A,35014926,yes,none (continuous urinary equol)
+A,21389178,yes,none (dairy as correlate of urinary equol)
+A,34980715,yes,none (continuous urinary equol)
+A,25587781,yes,none (continuous urinary equol)
+A,28264475,yes,none (continuous urinary equol)
+A,25634494,yes,none (enterolactone)
+A,23558443,yes,none (continuous urinary equol)
+A,12923554,yes,none (reference concentrations)
+A,22124753,yes,none (assay method)
+A,28574180,no,not applicable
+A,18180805,no,not applicable
+A,25332325,no,not applicable
+A,27256298,no,not applicable
+A,17464237,no,not applicable
+A,20173308,no,not applicable
+A,16127234,no,not applicable
+A,22373572,no,not applicable
+A,17403269,no,not applicable
+A,16205743,no,not applicable
+A,18419813,no,not applicable
+B,28345266,no,soy challenge
+B,24533060,no,soy challenge
+B,27352905,no,soy challenge
+B,29226551,no,soy challenge
+B,20205965,no,soy challenge (habitual diet also reported)
+B,18199709,no,soy challenge
+B,24461312,no,soy challenge
+B,22279666,no,soy challenge (habitual diet also reported)
+B,20364591,no,soy challenge (habitual diet also reported)
+B,27256298,no,soy challenge
+B,37803793,no,controlled supplement
+B,34593903,no,urine on habitual diet
+B,25380274,no,urine on habitual diet (restricted to daidzein >=100 ng/mL)
+B,23632985,no,urine on habitual diet
+B,38048315,no,urine on habitual diet
+B,34444002,no,urine on habitual diet
+B,28364866,no,urine on habitual diet
+B,37899210,no,urine on habitual diet
+B,41867326,no,urine on habitual diet (equol concentration threshold)
+B,36095141,no,urine on habitual diet
+B,27676633,no,not stated in abstract
+B,31168326,no,not stated in abstract
+B,38527713,no,not stated in abstract (compares definitions)
+B,16857839,no,not stated in abstract (method paper)
